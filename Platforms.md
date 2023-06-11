@@ -1,0 +1,1 @@
+For Chromebook, Windows, MacOS, iOS, Android
